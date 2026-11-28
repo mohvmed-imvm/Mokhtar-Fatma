@@ -6,7 +6,7 @@
 
 window.BIRTHDAY_CONFIG = {
   // عنوان التاب في المتصفح
-  title: "♡",
+  title: "Mokhtar♡Fatma",
 
   // الرسالة الشخصية
   // تقدر تستخدم <br> عشان تنزل سطر
@@ -19,5 +19,5 @@ window.BIRTHDAY_CONFIG = {
   `,
 
   // التوقيع الموجود تحت الرسالة
-  messageSignature: "♡"
+  messageSignature: "مختار ♡ فاطمه"
 };
